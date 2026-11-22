@@ -1,0 +1,30 @@
+URL's For Participant Banners
+
+"https://marcelbossasg.github.io/LOC/Participant_Banners/Waffle.png"
+"https://marcelbossasg.github.io/LOC/Participant_Banners/Beetje.png"
+"https://marcelbossasg.github.io/LOC/Participant_Banners/border.png"
+"https://marcelbossasg.github.io/LOC/Participant_Banners/EndmeKov.png"
+"https://marcelbossasg.github.io/LOC/Participant_Banners/Feet.png"
+"https://marcelbossasg.github.io/LOC/Participant_Banners/Fyve28.png"
+"https://marcelbossasg.github.io/LOC/Participant_Banners/InfernalQueen.png"
+"https://marcelbossasg.github.io/LOC/Participant_Banners/Kuronora.png"
+"https://marcelbossasg.github.io/LOC/Participant_Banners/LucaDiogo.png"
+"https://marcelbossasg.github.io/LOC/Participant_Banners/MarilBee.png"
+"https://marcelbossasg.github.io/LOC/Participant_Banners/Mariolol.png"
+"https://marcelbossasg.github.io/LOC/Participant_Banners/Milan.png"
+"https://marcelbossasg.github.io/LOC/Participant_Banners/Senndwich.png"
+"https://marcelbossasg.github.io/LOC/Participant_Banners/Soep.png"
+"https://marcelbossasg.github.io/LOC/Participant_Banners/Spodai.png"
+"https://marcelbossasg.github.io/LOC/Participant_Banners/Stofzoggoe.png"
+"https://marcelbossasg.github.io/LOC/Participant_Banners/Suiseism.png"
+"https://marcelbossasg.github.io/LOC/Participant_Banners/TheCakeKK.png"
+"https://marcelbossasg.github.io/LOC/Participant_Banners/Woebel.png"
+
+If any issues arise feel free to contact me on discord.
+@marcelbossasg
+
+[Please Note]
+Images here have been compressed. You shouldent be able to tell the diffrence but the files are avalible on google drive if needed. (or i can send you them directly)
+Also i would recommend downloading the files either way just to have them incase i ever change my website or delete the google drive.
+
+Thanks for reading :3 
