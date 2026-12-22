@@ -11,6 +11,6 @@
     localStorage.setItem(migrationKey, 'true');
   }
 
-  window.SITE_DEFAULT_THEME = availableThemes.includes(defaultTheme) ? defaultTheme : 'purple';
+  window.SITE_DEFAULT_THEME = availableThemes.includes(defaultTheme) ? defaultTheme : 'winter';
   document.documentElement.dataset.theme = availableThemes.includes(theme) ? theme : window.SITE_DEFAULT_THEME;
 })();
